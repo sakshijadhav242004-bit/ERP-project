@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/JAVA PROJECT SOFTWARES/MySql/MySql/mysql-connector-java-5.1.40/mysql-connector-java-5.1.40-bin.jar"/>
+	<classpathentry kind="lib" path="C:/JAVA PROJECT SOFTWARES/rs2xml.jar"/>
+	<classpathentry kind="lib" path="C:/project/jcalendar-1.4.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/commons-beanutils-1.8.3.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/commons-collections-3.0.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/commons-digester-2.1.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/commons-javaflow.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/commons-lang3-3.5.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/commons-lang3-3.5-javadoc.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/commons-lang3-3.5-sources.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/commons-lang3-3.5-tests.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/commons-lang3-3.5-test-sources.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/commons-logging-1.1.1.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/groovy-all-1.8.0.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/itext-2.1.7.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/jasperreports-5.6.0.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/jasperreports-fonts.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/jasperreports-javaflow.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/log4j.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/mysql-connector-java-5.1.40-bin.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/poi-3.9.jar"/>
+	<classpathentry kind="lib" path="C:/project/Java Report/Java Report/Jasper Imp Jar File/xalan.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
